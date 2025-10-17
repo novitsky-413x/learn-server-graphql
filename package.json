@@ -1,7 +1,7 @@
 {
-    "name": "learn-server-rest",
+    "name": "learn-server-graphql",
     "version": "1.0.0",
-    "description": "Example of a REST API with Node.js and Express",
+    "description": "Example of a graphQL with Node.js and Express",
     "main": "index.js",
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1",
@@ -9,7 +9,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/novitsky-413x/learn-server-rest"
+        "url": "https://github.com/novitsky-413x/learn-server-graphql"
     },
     "author": "Alexander Novitsky",
     "license": "ISC",
